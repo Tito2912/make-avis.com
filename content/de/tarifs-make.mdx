@@ -7,8 +7,10 @@ canonical: "/de/tarifs-make"
 type: "article"
 primaryKeyword: "Make Preise"
 date: "2026-03-20"
-updatedAt: "2026-03-20"
+updatedAt: "2026-12-28"
 jumpLinks:
+  - href: "#prix-officiels"
+    label: "Offizielle Preise"
   - href: "#modell"
     label: "Abrechnungsmodell"
   - href: "#schaetzen"
@@ -28,7 +30,7 @@ cta:
   buttonHref: "https://www.make.com/de/register?pc=makebyebyesalariat&utm_source=make-avis&utm_medium=cta&utm_campaign=cluster&utm_content=preise"
 faq:
   - q: "Gibt es einen Free Plan?"
-    a: "Je nach Land/Zeitraum gibt es oft einen Einstiegstarif. Prüfe die aktuelle Übersicht auf der offiziellen Pricing-Seite."
+    a: "Ja. Der Free-Tarif enthält 1.000 Credits pro Monat, 2 aktive Szenarien und mindestens 15 Minuten Abstand zwischen zwei Ausführungen (geprüft am 28. Dezember 2026)."
   - q: "Warum steigen Operations plötzlich?"
     a: "Typische Gründe: zu häufige Trigger, Loops ohne Limits, Retries bei Fehlern oder fehlende Filter. Run-History prüfen und Trigger/Fallback optimieren."
   - q: "Ist Make günstiger als Zapier?"
@@ -54,11 +56,32 @@ internalLinks:
     anchor: "Make Pros & Cons"
 ---
 
-<p className="muted">Preis-Guide · Aktualisiert 20. März 2026 · ~7–10 Min</p>
+<p className="muted">Preis-Guide · Aktualisiert 28. Dezember 2026 · ~7–10 Min</p>
 
 # Make Preise (2026): Kosten realistisch schätzen
 
 Der häufigste Fehler: einen Monatsplan auswählen, ohne die zentrale Variable zu verstehen — **Verbrauch** (Operations/Executions). Dieses Tutorial zeigt dir ein einfaches Modell, um Kosten zu schätzen, den passenden Plan zu wählen und unnötige Operations zu vermeiden.
+
+<h2 id="prix-officiels">Offizielle Make-Preise</h2>
+
+<div className="table-wrap">
+<table className="table">
+<thead>
+<tr><th>Tarif</th><th>Monatlich</th><th>Jährlich, pro Monat</th><th>Credits pro Monat</th><th>Aktive Szenarien</th></tr>
+</thead>
+<tbody>
+<tr><td>Free</td><td>0 $</td><td>0 $</td><td>1.000</td><td>2</td></tr>
+<tr><td>Core</td><td>16 $</td><td>11 $</td><td>10.000</td><td>unbegrenzt</td></tr>
+<tr><td>Pro</td><td>28 $</td><td>20 $</td><td>10.000</td><td>unbegrenzt</td></tr>
+<tr><td>Teams</td><td>51 $</td><td>36 $</td><td>10.000</td><td>unbegrenzt</td></tr>
+<tr><td>Enterprise</td><td>auf Anfrage</td><td>auf Anfrage</td><td>individuell</td><td>unbegrenzt</td></tr>
+</tbody>
+</table>
+</div>
+
+Preise am 28. Dezember 2026 auf make.com geprüft, in US-Dollar, für 10.000 Credits pro Monat. Der Preis steigt mit dem Credit-Volumen. Prüfe Endbetrag und Steuern vor dem Kauf.
+
+Seit dem 27. August 2025 rechnet Make in **Credits** statt in Operations ab. Die meisten Module verbrauchen 1 Credit pro Operation. KI-Funktionen und Code können mehr verbrauchen.
 
 <h2 id="modell">1) Abrechnungsmodell</h2>
 

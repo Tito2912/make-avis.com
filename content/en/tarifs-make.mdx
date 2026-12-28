@@ -7,8 +7,10 @@ canonical: "/en/tarifs-make"
 type: "article"
 primaryKeyword: "Make pricing"
 date: "2026-03-20"
-updatedAt: "2026-03-20"
+updatedAt: "2026-12-28"
 jumpLinks:
+  - href: "#prix-officiels"
+    label: "Official prices"
   - href: "#model"
     label: "How Make bills"
   - href: "#estimate"
@@ -28,7 +30,7 @@ cta:
   buttonHref: "https://www.make.com/en/register?pc=makebyebyesalariat&utm_source=make-avis&utm_medium=cta&utm_campaign=cluster&utm_content=pricing"
 faq:
   - q: "Does Make have a free plan?"
-    a: "Make usually offers an entry tier depending on the period and country. Verify the current offer on the official pricing page."
+    a: "Yes. The Free plan includes 1,000 credits per month, 2 active scenarios and a 15-minute minimum interval between runs (checked December 28, 2026)."
   - q: "Why does my operation count spike?"
     a: "Often because triggers run too frequently, loops aren’t controlled, retries happen, or errors are not handled. Add filters, deduplication and batching."
   - q: "Is Make cheaper than Zapier?"
@@ -52,11 +54,32 @@ internalLinks:
     anchor: "Make pros & cons"
 ---
 
-<p className="muted">Pricing guide · Updated Mar 20, 2026 · ~7–10 min</p>
+<p className="muted">Pricing guide · Updated Dec 28, 2026 · ~7–10 min</p>
 
 # Make pricing (2026): understand and estimate your budget
 
 The common trap is looking at a monthly plan without understanding the key variable: **consumption** (operations/executions). This page helps you estimate cost realistically, then reduce it without breaking automations.
+
+<h2 id="prix-officiels">Official Make prices</h2>
+
+<div className="table-wrap">
+<table className="table">
+<thead>
+<tr><th>Plan</th><th>Monthly</th><th>Annual, per month</th><th>Credits per month</th><th>Active scenarios</th></tr>
+</thead>
+<tbody>
+<tr><td>Free</td><td>$0</td><td>$0</td><td>1,000</td><td>2</td></tr>
+<tr><td>Core</td><td>$16</td><td>$11</td><td>10,000</td><td>unlimited</td></tr>
+<tr><td>Pro</td><td>$28</td><td>$20</td><td>10,000</td><td>unlimited</td></tr>
+<tr><td>Teams</td><td>$51</td><td>$36</td><td>10,000</td><td>unlimited</td></tr>
+<tr><td>Enterprise</td><td>custom</td><td>custom</td><td>custom</td><td>unlimited</td></tr>
+</tbody>
+</table>
+</div>
+
+Prices checked on make.com on December 28, 2026, in US dollars, for 10,000 credits per month. The price rises with credit volume. Check the final amount and taxes before paying.
+
+Since August 27, 2025, Make bills in **credits** instead of operations. Most modules use 1 credit per operation. AI features and code can use more.
 
 <h2 id="model">1) How Make bills (the logic)</h2>
 
