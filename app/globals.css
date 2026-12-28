@@ -553,3 +553,4 @@ pre {
   white-space: nowrap;
   border: 0;
 }
+.grid>*,.stack>*,.hero-grid>*{min-width:0}.hero-media img{max-width:100%;height:auto}pre{max-width:100%;overflow-x:auto}@media (max-width:640px){main table{display:block;overflow-x:auto}}
