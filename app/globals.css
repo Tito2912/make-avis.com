@@ -516,9 +516,25 @@ pre {
 }
 
 .cookie-actions {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  flex: none;
   gap: 10px;
-  flex-wrap: wrap;
+}
+
+.cookie-actions .btn-primary {
+  min-height: 44px;
+  overflow-wrap: anywhere;
+  background: linear-gradient(90deg, #ca298f, #d03298);
+}
+
+.cookie-actions .btn-primary:hover {
+  background: #ca298f;
+}
+
+.cookie-actions .btn-primary:focus-visible {
+  outline: 3px solid var(--fg);
+  outline-offset: 2px;
 }
 
 .cookie-banner.hidden {
@@ -529,15 +545,6 @@ pre {
   .cookie-banner {
     flex-direction: column;
     align-items: stretch;
-  }
-
-  .cookie-actions {
-    width: 100%;
-    justify-content: flex-end;
-  }
-
-  .cookie-actions button {
-    flex: 1;
   }
 }
 
